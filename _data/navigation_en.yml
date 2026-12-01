@@ -1,10 +1,10 @@
 - name: Home
-  link: ./en/index.html
+  link: ./index.html
 - name: About us
-  link: ./en/about-us.html
+  link: ./about-us.html
 - name: Services
-  link: ./en/services.html
+  link: ./services.html
 - name: Contact
-  link: ./en/contact.html
+  link: ./contact.html
 - name: Protposer
   link: http://protposer.biopredx.com
