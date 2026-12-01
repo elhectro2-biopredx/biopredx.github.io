@@ -1,10 +1,10 @@
 - name: Home
-  link: /biopredx.github.io/en/index.html
+  link: ./en/index.html
 - name: About us
-  link: /biopredx.github.io/en/about-us.html
+  link: ./en/about-us.html
 - name: Services
-  link: /biopredx.github.io/en/services.html
+  link: ./en/services.html
 - name: Contact
-  link: /biopredx.github.io/en/contact.html
+  link: ./en/contact.html
 - name: Protposer
   link: http://protposer.biopredx.com
