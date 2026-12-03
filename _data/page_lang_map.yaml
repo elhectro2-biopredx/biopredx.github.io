@@ -1,0 +1,9 @@
+/: /en/index.html
+/quienes-somos.html: /en/about-us.html
+/servicios.html: /en/services.html
+/contacto.html: /en/contact.html
+
+/en/index.html: /
+/en/about-us.html: /quienes-somos.html
+/en/services.html: /servicios.html 
+/en/contact.html: /contacto.html
