@@ -95,7 +95,7 @@ Protposer utiliza un modelo de regresión logística para predecir la probabilid
 |---------------------------|-------------------------------------------------------------|
 | Plan de soporte           | 	Básico                                                     |    
 | Horario                   | 	9-17h, hora de Madrid (UTC +02:00)                         | 
-| Canal                     | 	support@biopredx.com                                       | 
+| Canal                     | 	<support@biopredx.com>                                     | 
 | Disponibilidad objetivo   | 	95%                                                        |
 | Mantenimiento planificado | 	Preaviso de 1 semana en caso de mantenimiento planificado  |
 
