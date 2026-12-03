@@ -2,8 +2,14 @@
 /quienes-somos.html: /en/about-us.html
 /servicios.html: /en/services.html
 /contacto.html: /en/contact.html
+/cookies.html: /en/cookie-policy.html
+/privacidad.html: /en/privacy-policy.html
+/aviso-legal.html: /en/legal-notice.html
 
 /en/index.html: /
 /en/about-us.html: /quienes-somos.html
 /en/services.html: /servicios.html 
 /en/contact.html: /contacto.html
+/en/cookie-policy.html: /cookies.html
+/en/privacy-policy.html: /privacidad.html
+/en/legal-notice.html: /aviso-legal.html
