@@ -17,18 +17,21 @@ The publisher is BIOPREDX PREDICCIONES BIOLÓGICAS, S.L. Some cookies may be man
 
 ## 3. Categories
 
-•	Technical or necessary: enable navigation, security, language or essential preferences.
-•	Analytics: enable aggregated measurement of usage and performance.
-•	Personalization: remember non-essential options.
-•	Advertising or marketing: create profiles or measure campaigns.
+•	**Technical or necessary**: enable navigation, security, language or essential preferences.
+
+•	**Analytics**: enable aggregated measurement of usage and performance.
+
+•	**Personalization**: remember non-essential options.
+
+•	**Advertising or marketing**: create profiles or measure campaigns.
 
 ## 4. Inventory of website cookies
 
-There are no cookies of any kind on this website as of 11/Aug/2026.
+There are no non-essential cookies of any kind on this website as of 11/Aug/2026.
 
 ## 5. Consent and settings
 
-There are currently no cookies on this website. If there were, on your first visit you would be able to accept, reject or configure non-essential cookies. Rejecting must be as easy as accepting. No analytics or marketing cookies will be installed before you make your choice. You can change your choice at any time via "Configure cookies" in the footer. Withdrawing consent does not affect prior processing, but it will prevent future uses.
+There are currently no non-essential cookies on this website. If there were, on your first visit you would be able to accept, reject or configure non-essential cookies. Rejecting must be as easy as accepting. No analytics or marketing cookies will be installed before you make your choice. You can change your choice at any time via "Configure cookies" in the footer. Withdrawing consent does not affect prior processing, but it will prevent future uses.
 
 
 ## 6. Transfers and third parties
