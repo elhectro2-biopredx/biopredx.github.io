@@ -135,9 +135,13 @@ Si “Renovación automática” figura como NO, la operación finalizará al ve
 ## 11. Declaraciones, revisión y firma
 
 •	El Cliente declara que los datos de identificación y facturación facilitados son correctos y que contrata exclusivamente para fines empresariales o profesionales.
+
 •	Si la persona firmante actúa en nombre de una sociedad, institución o centro, declara disponer de facultades suficientes para obligarlo y se compromete a acreditar su representación si BIOPREDX lo solicita.
+
 •	El Cliente declara haber recibido, leído y podido conservar las Condiciones Generales, esta Propuesta/Condicionado Particular y los anexos expresamente indicados antes de la firma.
+
 •	La firma implica aceptación de la Finalidad Permitida, limitaciones científicas y regulatorias, precio, duración, renovación, obligaciones de seguridad, propiedad intelectual, confidencialidad y demás condiciones contractuales aplicables.
+
 •	Las Partes acuerdan que la contratación solo quedará perfeccionada mediante la firma de la versión final de la hoja de servicio o por el mecanismo de aceptación expresa e inequívoca que se indique en esta propuesta. La simple recepción del email, descarga del archivo, silencio o continuación de conversaciones no constituye aceptación.
 
 
