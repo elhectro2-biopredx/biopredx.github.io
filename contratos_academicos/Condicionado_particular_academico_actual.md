@@ -11,10 +11,10 @@ __________________
 ## 1. Identificación de la propuesta 
 <small>*(datos a rellenar en hoja de servicio)</small>
 
-| N.º / referencia de propuesta | 	{{ID_PROPUESTA}}*       |
+| N.º / referencia de propuesta | 	ID_PROPUESTA*       |
 |-------------------------------|--------------------------|
-| Fecha de emisión              | 	{{FECHA_EMISION}}*      |
-| Válida hasta                  | 	{{FECHA_CADUCIDAD}}*    |
+| Fecha de emisión              | 	FECHA_EMISION*      |
+| Válida hasta                  | 	FECHA_CADUCIDAD*    |
 | Versión Condiciones Generales | 	Versión 1.1 · 3/12/2026 |
 | Idioma contractual            | 	Español                 |
 | Estado del documento          | 	BORRADOR PARA REVISIÓN  |
@@ -39,15 +39,15 @@ __________________
 
 | Campo                             | 	Contenido                                                                                                                                              |
 |-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Razón social / nombre profesional | 	{{CLIENTE_RAZON_SOCIAL}}*                                                                                                                              |
-| NIF / VAT / identificador         | 	{{CLIENTE_NIF_VAT}}*                                                                                                                                   |
-| Domicilio                         | 	{{CLIENTE_DOMICILIO}}*                                                                                                                                 |
-| País                              | 	{{CLIENTE_PAIS}}*                                                                                                                                      |
-| Registro / datos corporativos     | 	{{CLIENTE_REGISTRO}}*                                                                                                                                  |
-| Persona que contrata              | 	{{REPRESENTANTE_NOMBRE}}*                                                                                                                              |
-| Cargo                             | 	{{REPRESENTANTE_CARGO}}*                                                                                                                               |
-| Email profesional                 | 	{{REPRESENTANTE_EMAIL}}*                                                                                                                               |
-| Teléfono                          | 	{{REPRESENTANTE_TELEFONO}}*                                                                                                                            |
+| Razón social / nombre profesional | 	CLIENTE_RAZON_SOCIAL*                                                                                                                              |
+| NIF / VAT / identificador         | 	CLIENTE_NIF_VAT*                                                                                                                                   |
+| Domicilio                         | 	CLIENTE_DOMICILIO*                                                                                                                                 |
+| País                              | 	CLIENTE_PAIS*                                                                                                                                      |
+| Registro / datos corporativos     | 	CLIENTE_REGISTRO*                                                                                                                                  |
+| Persona que contrata              | 	REPRESENTANTE_NOMBRE*                                                                                                                              |
+| Cargo                             | 	REPRESENTANTE_CARGO*                                                                                                                               |
+| Email profesional                 | 	REPRESENTANTE_EMAIL*                                                                                                                               |
+| Teléfono                          | 	REPRESENTANTE_TELEFONO*                                                                                                                            |
 | Declaración de facultades         | 	El aceptante declara actuar dentro de una actividad profesional académica no comercial y disponer de facultades suficientes para vincular al Cliente.  | 
 
 
@@ -61,9 +61,9 @@ __________________
 | Entorno                  | 	Cloud                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | Modalidad                | 	Prueba                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | Plan comercial           | 	Academic Free                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| Fecha de inicio          | 	{{FECHA_INICIO}}*                                                                                                                                                                                                                                                                                                                                                                                                             |
+| Fecha de inicio          | 	FECHA_INICIO*                                                                                                                                                                                                                                                                                                                                                                                                             |
 | Duración inicial         | 	3 meses                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| Usuarios autorizados     | 	1 usuario: {{MAIL_USUARIO}}*                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Usuarios autorizados     | 	1 usuario: MAIL_USUARIO*                                                                                                                                                                                                                                                                                                                                                                                                  |
 | Volumen / consumo        | 	5 usos simultáneos                                                                                                                                                                                                                                                                                                                                                                                                            |
 | Unidad de consumo        | 	Un uso es el lanzamiento del análisis para una estructura. Se considera terminado cuando se envía el informe de resultados o un mail de error. La plataforma posee mecanismos para evitar el lanzamiento de dos estructuras con el mismo código en las bases de datos o nombre de archivo. Saltarse estas medidas (por ejemplo, cambiando el nombre de archivo) supondrá lanzar 2 trabajos, aunque la estructura sea la misma |
 | Almacenamiento / límites | 	Los informes resultantes se almacenarán durante un mínimo de 30 días                                                                                                                                                                                                                                                                                                                                                          |
@@ -116,8 +116,8 @@ Protposer utiliza un modelo de regresión logística para predecir la probabilid
 
 | Campo                          | 	Contenido         |
 |--------------------------------|--------------------|
-| Fecha de inicio                | 	{{FECHA_INICIO}}* |
-| Fecha prevista de finalización | 	{{FECHA_FIN}}*    |
+| Fecha de inicio                | 	FECHA_INICIO* |
+| Fecha prevista de finalización | 	FECHA_FIN*    |
 | Renovación automática          | 	No                |
 
 ##### Regla de claridad
