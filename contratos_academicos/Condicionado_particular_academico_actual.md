@@ -134,7 +134,7 @@ Si “Renovación automática” figura como NO, la operación finalizará al ve
 
 ## 11. Declaraciones, revisión y firma
 
-•	El Cliente declara que los datos de identificación y facturación facilitados son correctos y que contrata exclusivamente para fines empresariales o profesionales.
+•	El Cliente declara que los datos de identificación y facturación facilitados son correctos y que contrata exclusivamente para fines profesionales académicos no comerciales.
 
 •	Si la persona firmante actúa en nombre de una sociedad, institución o centro, declara disponer de facultades suficientes para obligarlo y se compromete a acreditar su representación si BIOPREDX lo solicita.
 
