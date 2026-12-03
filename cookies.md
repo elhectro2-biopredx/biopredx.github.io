@@ -24,11 +24,11 @@ El editor es BIOPREDX PREDICCIONES BIOLÓGICAS, S.L. Algunas cookies pueden ser 
 
 ## 4. Inventario de cookies del sitio web
 
-No hay cookies de ningún tipo en este sitio web, a 11 de agosto de 2026.
+No hay cookies no esenciales de ningún tipo en este sitio web, a 11 de agosto de 2026.
 
 ## 5. Consentimiento y configuración
 
-Actualmente no hay cookies en este sitio web. Si las hubiera, al entrar por primera vez, podrá aceptar, rechazar o configurar cookies no necesarias. Rechazar debe ser tan sencillo como aceptar. No se instalarán cookies analíticas o de marketing antes de su elección. Puede modificarla en cualquier momento mediante “Configurar cookies” en el footer. La retirada no afecta a tratamientos previos, pero impedirá usos futuros.
+Actualmente no hay cookies no esenciales en este sitio web. Si las hubiera, al entrar por primera vez, podrá aceptar, rechazar o configurar cookies no necesarias. Rechazar debe ser tan sencillo como aceptar. No se instalarán cookies analíticas o de marketing antes de su elección. Puede modificarla en cualquier momento mediante “Configurar cookies” en el footer. La retirada no afecta a tratamientos previos, pero impedirá usos futuros.
 
 
 ## 6. Transferencias y terceros
