@@ -17,10 +17,13 @@ El editor es BIOPREDX PREDICCIONES BIOLÓGICAS, S.L. Algunas cookies pueden ser 
 
 ## 3. Categorías
 
-•	Técnicas o necesarias: permiten navegación, seguridad, idioma o preferencias esenciales.
-•	Analíticas: permiten medir uso y rendimiento de forma agregada.
-•	Personalización: recuerdan opciones no esenciales.
-•	Publicidad o marketing: crean perfiles o miden campañas.
+•	**Técnicas o necesarias**: permiten navegación, seguridad, idioma o preferencias esenciales.
+
+•	**Analíticas**: permiten medir uso y rendimiento de forma agregada.
+
+•	**Personalización**: recuerdan opciones no esenciales.
+
+•	**Publicidad o marketing**: crean perfiles o miden campañas.
 
 ## 4. Inventario de cookies del sitio web
 
