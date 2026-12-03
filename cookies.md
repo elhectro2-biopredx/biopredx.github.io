@@ -10,7 +10,7 @@ title: Política de cookies
 Las cookies y tecnologías similares son archivos o identificadores que se almacenan o consultan en el dispositivo al visitar una web. Pueden ser necesarias para el funcionamiento o utilizarse para medir audiencia, personalizar o realizar marketing. Las cookies no necesarias solo se utilizarán cuando exista una base válida y, normalmente, consentimiento.
 
 
-# 2. Quién utiliza las cookies
+## 2. Quién utiliza las cookies
 
 El editor es BIOPREDX PREDICCIONES BIOLÓGICAS, S.L. Algunas cookies pueden ser gestionadas por terceros, como el proveedor de analítica, según la configuración real descrita en la tabla.
 
@@ -22,12 +22,13 @@ El editor es BIOPREDX PREDICCIONES BIOLÓGICAS, S.L. Algunas cookies pueden ser 
 •	Personalización: recuerdan opciones no esenciales.
 •	Publicidad o marketing: crean perfiles o miden campañas.
 
-## 4. Inventario a completar tras el escaneo
+## 4. Inventario de cookies del sitio web
 
+No hay cookies de ningún tipo en este sitio web, a 11 de agosto de 2026.
 
 ## 5. Consentimiento y configuración
 
-Al entrar por primera vez, podrá aceptar, rechazar o configurar cookies no necesarias. Rechazar debe ser tan sencillo como aceptar. No se instalarán cookies analíticas o de marketing antes de su elección. Puede modificarla en cualquier momento mediante “Configurar cookies” en el footer. La retirada no afecta a tratamientos previos, pero impedirá usos futuros.
+Actualmente no hay cookies en este sitio web. Si las hubiera, al entrar por primera vez, podrá aceptar, rechazar o configurar cookies no necesarias. Rechazar debe ser tan sencillo como aceptar. No se instalarán cookies analíticas o de marketing antes de su elección. Puede modificarla en cualquier momento mediante “Configurar cookies” en el footer. La retirada no afecta a tratamientos previos, pero impedirá usos futuros.
 
 
 ## 6. Transferencias y terceros
