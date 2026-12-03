@@ -13,9 +13,9 @@ NIF: B26817882.
 
 Domicilio: C/ Ramón Ardid 6, Edificio CEMINEM 2 UNIZAR, 50018 Zaragoza.
 
-Correo de privacidad: privacidad@biopredx.com.
+Correo de privacidad: <privacy@biopredx.com>.
 
-Contacto general: info@biopredx.com.
+Contacto general: <info@biopredx.com>.
 
 
 ## 2. Alcance
