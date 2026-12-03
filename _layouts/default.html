@@ -27,8 +27,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript> -->
  <!-- End Google Tag Manager (noscript) -->
     <a id="skip-to-content" href="#content">Pasa al contenido.</a>
-    {% assign target_url = site.data.page_map[page.url] %}
-    <h3>"Prueba {{ page.url }}"</h4>
+    {% assign target_url = site.data.page_lang_map[page.url] %}
+    <h3>"Prueba {{ page.url }}"</h3>
 {% if target_url %}
   <h3 style="text-align: center;"> <a href="{{ target_url | relative_url }}" class="btn">Switch Page</a>
 {% endif %}
