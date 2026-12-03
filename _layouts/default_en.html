@@ -26,7 +26,10 @@ End Google Tag Manager -->
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 End Google Tag Manager (noscript) -->
     <a id="skip-to-content" href="#content">Skip to the content.</a>
-    <h3 style="text-align: center;color: red;"> <a  href="{{ site.baseurl }}/" > Cambia a español </h3>
+    {% assign target_url = site.data.page_lang_map[page.url] %}
+    {% if target_url %}
+      <h3 style="text-align: center;"> <a href="{{ target_url | relative_url }}"> Cambia a español </h3>
+    {% endif %}
     <header class="page-header" role="banner">
       
       <h1> <a href="{{ site.baseurl }}/index.html"> <img src="{{ '/assets/image/BioPredX_logo.png' | relative_url}}" width=75%></a> </h1>
