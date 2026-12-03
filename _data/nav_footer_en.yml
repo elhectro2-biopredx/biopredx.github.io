@@ -1,0 +1,6 @@
+- name: Legal notice     
+  link: /legal-notice.html
+- name: Privacy policy    
+  link: /privacy-policy.html
+- name: Cookie policy    
+  link: /cookie-policy.html
