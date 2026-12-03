@@ -2,7 +2,6 @@
 layout: default
 title: Home
 ---
-![Logo_BioPredX](/assets/img/logo_biopredx.png)
 
 Condiciones particulares de contratación Protposer como SaaS B2B con licencia académica
 ====================================================================================
