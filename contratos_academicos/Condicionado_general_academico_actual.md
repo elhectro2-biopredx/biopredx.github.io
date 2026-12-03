@@ -18,8 +18,8 @@ __________________
 | Registro             | 	Registro Mercantil de Zaragoza, hoja Z-77656, inscripción 1.ª                                                                                                                           |
 | Ámbito               | 	Contratación exclusivamente B2B académico: profesionales, entidades de investigación y otros destinatarios que actúen con finalidad académica no comercial.                             |
 | Productos            | 	Protposer, según Condicionado Particular.                                                                                                                                               |
-| Canal                | 	Propuesta contractual remitida por correo electrónico, seguida de revisión y firma electrónica o intercambio de ejemplares firmados. No existe checkout ni aceptación automática en web. |
-| Versión              | 	1.1 · 03/12/2026                                                                                                                                                                        |                                                                                                                                                                                 |
+| Canal                | 	Propuesta contractual remitida por correo electrónico, seguida de revisión y firma electrónica o intercambio de ejemplares firmados. No existe checkout ni aceptación automática en web.|
+| Versión              | 	1.1 · 03/12/2026                                                                                                                                                                        |
 | Documentos asociados | 	Propuesta/Condicionado Particular y hoja de pedido con enlaces a el condicionado general y particular.                                                                                  |
 
 ## Índice
