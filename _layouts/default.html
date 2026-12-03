@@ -28,10 +28,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <!-- End Google Tag Manager (noscript) -->
     <a id="skip-to-content" href="#content">Pasa al contenido.</a>
     {% assign target_url = site.data.page_lang_map[page.url] %}
-    <h3>"Prueba {{ page.url }}"</h3>
-{% if target_url %}
-  <h3 style="text-align: center;"> <a href="{{ target_url | relative_url }}" class="btn">Switch Page</a>
-{% endif %}
+    {% if target_url %}
+      <h3 style="text-align: center;"> <a href="{{ target_url | relative_url }}"> Switch to English</h3>
+    {% endif %}
     <!--h3 style="text-align: center;"> <a  href="{{ site.baseurl }}/en/index.html"> Switch to English </h3-->
 
     <header class="page-header" role="banner">
