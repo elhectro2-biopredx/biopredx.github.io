@@ -310,7 +310,7 @@ El feedback podrá ser utilizado por BIOPREDX para mejorar sus productos siempre
 
 ### 21. Componentes, proveedores y subcontratistas
 
-El Servicio puede depender de infraestructura, librerías, APIs, bases de datos, predictores o componentes de terceros. BIOPREDX procurará disponer de derechos suficientes para el uso comercial contratado e identificará restricciones materiales en la Documentación cuando sean relevantes.
+El Servicio puede depender de infraestructura, librerías, APIs, bases de datos, predictores o componentes de terceros. BIOPREDX procurará disponer de derechos suficientes para el uso contratado e identificará restricciones materiales en la Documentación cuando sean relevantes.
 
 BIOPREDX podrá utilizar proveedores y subcontratistas manteniendo la responsabilidad contractual por sus obligaciones. Cuando actúen como subencargados de Datos Personales se aplicará el DPA y la lista de subencargados.
 
