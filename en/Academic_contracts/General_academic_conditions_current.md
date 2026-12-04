@@ -138,7 +138,7 @@ The contractual relationship comprises, as applicable, the signed Proposal/Speci
 
 These General Terms shall be incorporated only where the Customer has had a genuine opportunity to familiarise itself with their entire content before signing. Transmission by email must allow the documents to be retained and reproduced; a stable link may be used as an aid, but for significant Transactions it is recommended that the PDF version actually applicable be attached.
 
-In the event of conflict, the Specific Terms shall prevail for the particular Transaction; in matters of data protection, the DPA shall prevail; and in matters of healthcare purpose, regulatory status or human oversight, the applicable Regulatory Information Sheet shall prevail. No document may be interpreted so as to extend any clinical, data-related or regulatory use not expressly authorised.
+In the event of conflict, the Specific Terms shall prevail for the particular Transaction; in matters of data protection, the DPA shall prevail; and in matters of healthcare purpose, regulatory status or human oversight, the applicable Regulatory Information Sheet shall prevail. No document may be interpreted so as to extend any clinical, data-related or regulatory use not expressly authorised. A translation of the contract is offered in English. However, in the event of conflicting interpretations, the Spanish-language version shall prevail.
 
 The Customer’s own purchasing terms, portals, administrative orders or forms shall not modify the contract unless expressly accepted by an authorised person at BIOPREDX in a traceable manner.
 
