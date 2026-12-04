@@ -18,6 +18,7 @@ __________________
 | General Terms version | 	Version 1.1 · 3/12/2026 |
 | Contractual language            | 	English^                 |
 | Document status          | 	DRAFT FOR REVIEW  |
+
 <small>^A translation of the contract is offered in English. However, in the event of conflicting interpretations, the Spanish-language version shall prevail. </small>
 
 
@@ -151,4 +152,4 @@ If “Automatic renewal” is stated as NO, the Transaction shall end upon expir
 Once both Parties have signed the final version of the service form, BIOPREDX shall send a complete contractual copy to the designated email address or confirm the availability of the executed copy. The contract shall take effect on the date of the last signature, unless the proposal itself specifies a different effective date or start date. Technical activation may be conditional upon payment, a purchase order, DPA, security checks, user registration or other expressly identified requirements.
 
 # Version history
-[**Version 1.1:** (3/12/2026)](/contratos_academicos/Condicionado_particular_academico_actual.html) 
+[**Version 1.1:** (3/12/2026)](/en/Academic_contracts/Specific_academic_conditions_current.html) 
