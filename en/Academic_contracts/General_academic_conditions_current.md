@@ -481,4 +481,4 @@ Unless the Specific Terms provide otherwise, the B2B contract shall be deemed co
 Before commencing legal proceedings, the Parties shall endeavour to negotiate in good faith for thirty days, except in cases of urgency, interim relief or risk of expiry of a limitation period. For any dispute, unless arbitration or a jurisdiction is expressly agreed in the Specific Terms, the Parties submit to the jurisdiction of the Courts and Tribunals of Zaragoza.
 
 # Version history
-[**Version 1.1:** (3/12/2026)](/contratos_academicos/Condicionado_general_academico_actual.html) 
+[**Version 1.1:** (3/12/2026)](/en/Academic_contracts/General_academic_conditions_current.html) 
